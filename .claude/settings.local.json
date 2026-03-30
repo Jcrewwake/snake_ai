@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile snake_env.py)",
+      "Bash(python -m py_compile dqn_agent.py)",
+      "Bash(python -m py_compile train.py)",
+      "Bash(python -m py_compile play.py)",
+      "Bash(python3:*)",
+      "Bash(pip install:*)",
+      "Bash(pip3 install:*)",
+      "Bash(ls:*)",
+      "Bash(tee /tmp/snake_train.log)",
+      "Bash(wait)",
+      "Bash(kill 1460768 1460788 1460789 1462218 1462238)",
+      "Bash(echo $DISPLAY)",
+      "Bash(git init:*)",
+      "Bash(git config:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git remote:*)",
+      "Bash(git push:*)",
+      "Bash(curl -s --max-time 5 https://github.com)"
+    ]
+  }
+}
