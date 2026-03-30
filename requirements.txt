@@ -1,0 +1,8 @@
+# Core dependencies
+torch
+numpy
+matplotlib
+
+# Optional: required only for graphical rendering in play.py
+# Install with:  pip install pygame
+pygame  # optional
